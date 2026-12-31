@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract Manthan Shah avatar illustration</title>
+  <desc id="desc">A stylized illustrated portrait card using deep navy, indigo, and soft blue tones.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252d50"/><stop offset="1" stop-color="#111725"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#6576d8"/><stop offset="1" stop-color="#343c70"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#7485ff" stop-opacity=".32"/><stop offset="1" stop-color="#7485ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="560" height="640" rx="28" fill="url(#bg)"/>
+  <circle cx="390" cy="190" r="210" fill="url(#glow)"/>
+  <circle cx="280" cy="300" r="205" fill="none" stroke="#59658f" stroke-opacity=".28"/>
+  <circle cx="280" cy="300" r="174" fill="none" stroke="#8795e8" stroke-opacity=".17" stroke-dasharray="3 10"/>
+  <path d="M98 640c11-135 76-217 182-217s172 82 182 217" fill="url(#shirt)"/>
+  <path d="m223 423 57 74 57-74-22-34h-70z" fill="#e9c3aa"/>
+  <ellipse cx="280" cy="293" rx="111" ry="135" fill="#d6a98e"/>
+  <path d="M169 276c-6-101 39-163 117-163 78 0 121 61 106 164l-20-62c-42 9-112-2-157-31-10 37-25 67-46 92z" fill="#202031"/>
+  <path d="M215 302c14 0 25 6 31 16M315 318c6-10 17-16 31-16" fill="none" stroke="#493638" stroke-width="8" stroke-linecap="round"/>
+  <path d="M252 375c18 11 38 11 56 0" fill="none" stroke="#8c514e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M231 450h98l-49 61z" fill="#d8e0ff"/>
+  <path d="M238 441c15 26 29 38 42 38s27-12 42-38" fill="none" stroke="#acb8ff" stroke-width="3"/>
+  <text x="38" y="590" fill="#b7c1ff" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">MANTHAN SHAH - DEVELOPER</text>
+</svg>

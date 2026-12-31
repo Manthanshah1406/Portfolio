@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Local environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local editor and tool artifacts
+*.local
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
